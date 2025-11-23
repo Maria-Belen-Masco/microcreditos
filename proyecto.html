@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>microcréditos</title>
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <div class="container header-container">
+            <div class="logo"><span>MICROCREDITOS</span>USDT</div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contacto" class="btn">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>MICROCREDITOS CON USDT</h1>
+            <p>Servicios financieros rápidos, seguros y transparentes con tasas bajas y términos flexibles</p>
+            <a href="#contacto" class="btn">Comenzar Ahora</a>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card" onclick="openWhatsApp('Servicio 1')">
+                    <div class="service-icon">💰</div>
+                    <h3>compra y venta de divisas</h3>
+                    <p>Administramos tu cartera de inversiones con estrategias diversificadas y de bajo riesgo.</p>
+                </div>
+                <div class="service-card" onclick="openWhatsApp('Servicio 2')">
+                    <div class="service-icon">📈</div>
+                    <h3>Asesoría Financiera</h3>
+                    <p>Te ayudamos a tomar decisiones informadas para alcanzar tus metas financieras.</p>
+                    
+                </div>
+                <div class="service-card" onclick="openWhatsApp('Servicio 3')">
+                    <div class="service-icon">🛡️</div>
+                    <h3>inversion en criptomonedas</h3>
+                    <p>Estrategias conservadoras enfocadas en preservar tu capital ante la volatilidad del mercado.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre Nosotros</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Quienes somos</h3>
+                    <p>Ofrecemos microcréditos a través de USDT con suscripción anual<BR>
+                     y verificación KYC. Nuestra plataforma proporciona opciones de préstamo<br>
+                    flexibles con tasas de interés competitivas, diseñadas para ayudar a individuos<br>
+                    y empresas a crecer sus oportunidades financieras.</p>
+                    <a href="#contacto" class="btn">Conoce Más</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Equipo de JH Safe Investments">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+<section id="blog" class="blog">
+    <div class="section-title">
+        <h2>blog</h2>
+    <div class="blog-grid">
+        <div class="blog-card">
+            <img src="imagenes/img1.webp" alt="Cliente 1">
+            <a href="https://wise.com/es/currency-converter/usd-to-bob-rate/history">novedades del mercado</a>
+        </div>
+        <div class="blog-card">
+            <img src="imagenes/img2.jpg" alt="Cliente 2">
+            <a href="https://www.bcb.gob.bo/">estadisticas del dolar</a>
+        </div>
+        <div class="blog-card">
+            <img src="imagenes/img3.webp" alt="Cliente 3">
+            <a href="https://www.binance.com/en/events/start-now?utm_source=googleadwords_int&utm_medium=cpc&ref=WMNC7PBZ&gad_source=1&gad_campaignid=21903326800&gbraid=0AAAAABZJ-KYCkENJu-gmjoK3IfAXaWdN1&gclid=CjwKCAiA24XJBhBXEiwAXElO3yRdU34aHJNqJs8Y9xi_qK5VJlWHZANV4YpAjflZ8BVjUTZ1ZhWFJxoCg_oQAvD_BwE">criptomonedas</a>
+        </div>
+</div>
+    </div>
+</section>
+
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contáctanos</h2>
+                <p>Estamos aquí para responder todas tus preguntas sobre nuestros servicios de inversión.</p>
+                <div class="service-card" onclick="openWhatsApp('Servicio 1')">
+                <button>Contactar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="#">compra y venta de divisas</a></li>
+                        <li><a href="#">Asesoría Financiera</a></li>
+                        <li><a href="#">inversion en criptomonedas</a></li>
+                        <li><a href="#">Planificación de Jubilación</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <ul>
+                        <li>📞 Teléfono: +591 73560795</li>
+                        <li>✉️ Email: info@jhsafeinvestments.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; microcréditosudst. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
